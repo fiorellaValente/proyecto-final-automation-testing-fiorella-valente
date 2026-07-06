@@ -22,9 +22,13 @@ SCREENSHOTS_DIR.mkdir(parents=True, exist_ok=True)
 def driver():
     options = webdriver.ChromeOptions()
 
+    options.add_argument("--guest")
     options.add_argument("--start-maximized")
 
-    options.add_argument("--guest")   # 👈 agregar
+    # Necesario para GitHub Actions
+    options.add_argument("--headless=new")
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-dev-shm-usage")
 
     browser = webdriver.Chrome(options=options)
 
