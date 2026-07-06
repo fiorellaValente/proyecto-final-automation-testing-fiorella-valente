@@ -35,7 +35,7 @@ Talento Tech - Automatización QA
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU-USUARIO/proyecto-final-automation-testing-fiorella-valente.git
+git clone https://github.com/fiorellaValente/proyecto-final-automation-testing-fiorella-valente.git
 ```
 
 Ingresar al proyecto:
