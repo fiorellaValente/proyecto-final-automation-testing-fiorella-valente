@@ -1,0 +1,4 @@
+username,password,should_login,description
+standard_user,secret_sauce,True,valid standard user
+locked_out_user,secret_sauce,False,locked out user
+invalid_user,wrong_password,False,invalid credentials
