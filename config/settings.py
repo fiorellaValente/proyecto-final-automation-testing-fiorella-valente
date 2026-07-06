@@ -1,5 +1,6 @@
 BASE_URL = "https://www.saucedemo.com/"
 API_BASE_URL = "https://jsonplaceholder.typicode.com"
+REQRES_BASE_URL = "https://reqres.in/api"
 
 DEFAULT_TIMEOUT = 10
 
