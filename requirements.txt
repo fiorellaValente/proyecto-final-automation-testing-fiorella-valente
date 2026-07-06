@@ -1,6 +1,5 @@
 pytest
 selenium
-webdriver-manager
 pytest-html
 pytest-rerunfailures
 requests
