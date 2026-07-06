@@ -21,7 +21,10 @@ SCREENSHOTS_DIR.mkdir(parents=True, exist_ok=True)
 @pytest.fixture
 def driver():
     options = webdriver.ChromeOptions()
+
     options.add_argument("--start-maximized")
+
+    options.add_argument("--guest")   # 👈 agregar
 
     browser = webdriver.Chrome(options=options)
 
