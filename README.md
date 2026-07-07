@@ -4,15 +4,15 @@
 
 Proyecto final desarrollado para el curso de **Automatización QA** de **Talento Tech**.
 
-El objetivo del proyecto es automatizar pruebas funcionales sobre una aplicación web utilizando **Python, Selenium WebDriver y Pytest**, aplicando el patrón **Page Object Model (POM)**, parametrización de pruebas y datos externos (CSV y JSON). Además, se implementan pruebas de API utilizando la librería **Requests**.
+El objetivo del proyecto es automatizar pruebas funcionales sobre la aplicación web **SauceDemo** utilizando **Python, Selenium WebDriver y Pytest**, aplicando el patrón **Page Object Model (POM)** para mejorar la organización, reutilización y mantenimiento del código. Además, se implementan pruebas de API sobre **ReqRes** utilizando la librería **Requests**.
 
 ---
 
 ## Autora
 
-Fiorella Valente
-Talento Tech - Automatización QA
-2026
+**Fiorella Valente**
+
+Proyecto Final del curso **Automatización QA** - **Talento Tech** (2026).
 
 ---
 
@@ -27,6 +27,7 @@ Talento Tech - Automatización QA
 - Faker
 - Git
 - GitHub
+- GitHub Actions
 
 ---
 
@@ -44,15 +45,13 @@ Ingresar al proyecto:
 cd proyecto-final-automation-testing-fiorella-valente
 ```
 
-Crear entorno virtual:
+Crear un entorno virtual:
 
 ```bash
 python -m venv .venv
 ```
 
-Activarlo:
-
-Windows
+Activar el entorno virtual (Windows):
 
 ```bash
 .venv\Scripts\activate
@@ -116,7 +115,7 @@ Valida:
 
 - Visualización del producto agregado.
 - Cantidad de productos.
-- Flujo correcto hacia Checkout.
+- Flujo correcto hacia el carrito.
 
 ---
 
@@ -124,24 +123,24 @@ Valida:
 
 Automatiza el proceso completo de compra:
 
-- Datos del cliente.
+- Ingreso de datos del cliente.
 - Confirmación del pedido.
-- Validación del mensaje final.
+- Validación del mensaje final de compra.
 
 ---
 
 ### Test API
 
-Se automatizan pruebas sobre la API de ReqRes:
+Se automatizan pruebas sobre la API pública de ReqRes:
 
-- GET Usuario.
-- POST Crear Usuario.
-- DELETE Usuario.
+- GET de usuario.
+- POST para creación de usuario.
+- DELETE de usuario.
 
 Validando:
 
-- Código de estado.
-- Respuesta JSON.
+- Código de estado HTTP.
+- Contenido de la respuesta JSON.
 - Tiempo de respuesta.
 - Campos esperados.
 
@@ -157,7 +156,7 @@ El proyecto utiliza archivos externos para facilitar el mantenimiento de los cas
 data/users.csv
 ```
 
-Contiene usuarios para las pruebas de Login.
+Contiene los usuarios utilizados para las pruebas parametrizadas de Login.
 
 ### JSON
 
@@ -165,34 +164,40 @@ Contiene usuarios para las pruebas de Login.
 data/products.json
 ```
 
-Contiene productos utilizados en las pruebas del inventario.
+Contiene los productos utilizados en las pruebas del inventario.
 
 ---
 
 ## Ejecución de pruebas
 
-Ejecutar todas las pruebas:
+Ejecutar toda la suite:
 
 ```bash
 python -m pytest -v
 ```
 
-Solo UI:
+Ejecutar únicamente las pruebas UI:
 
 ```bash
 python -m pytest tests -v
 ```
 
-Solo API:
+Ejecutar únicamente las pruebas API:
 
 ```bash
 python -m pytest tests_api -v
 ```
 
-Solo Smoke:
+Ejecutar pruebas Smoke:
 
 ```bash
 python -m pytest -m smoke -v
+```
+
+Ejecutar pruebas de Regresión:
+
+```bash
+python -m pytest -m regression -v
 ```
 
 ---
@@ -205,7 +210,7 @@ El proyecto genera automáticamente un reporte HTML en:
 reports/report.html
 ```
 
-Además, cuando una prueba UI falla, se almacena automáticamente una captura de pantalla en:
+Cuando una prueba de interfaz falla, se almacena automáticamente una captura de pantalla en:
 
 ```
 reports/screens/
@@ -213,16 +218,23 @@ reports/screens/
 
 ---
 
-## Resultado del proyecto
+## Características implementadas
 
-El proyecto cuenta con:
+- Automatización de pruebas UI mediante Selenium WebDriver.
+- Automatización de pruebas API mediante Requests.
+- Implementación del patrón Page Object Model (POM).
+- Uso de fixtures y parametrización con Pytest.
+- Lectura de datos externos mediante archivos CSV y JSON.
+- Generación automática de reportes HTML.
+- Captura automática de evidencias en pruebas fallidas.
+- Registro de ejecución mediante logging.
+- Control de versiones utilizando Git y GitHub.
+- Integración continua (CI) mediante GitHub Actions para ejecutar las pruebas automáticamente en cada push.
 
-- Automatización UI mediante Selenium.
-- Automatización API mediante Requests.
-- Implementación de Page Object Model.
-- Datos externos CSV y JSON.
-- Parametrización de pruebas.
-- Reportes HTML.
-- Capturas automáticas en fallos.
-- Logging.
-- Uso de Git para control de versiones.
+---
+
+## Repositorio
+
+GitHub:
+
+https://github.com/fiorellaValente/proyecto-final-automation-testing-fiorella-valente
